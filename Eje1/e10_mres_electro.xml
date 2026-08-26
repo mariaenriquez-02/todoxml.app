@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <!-- MARIA RENEE E1 - -->
+<pedido numero="PED-003" fecha="2026-07-18" prioridad="normal">
+  <!--  Información de la persona que realiza el pedido  -->
+  <cliente>
+    <nombre>Maria Renee</nombre>
+    <apellidos>Enriquez Sandoval</apellidos>
+  </cliente>
+  <!--  Dirección utilizada para entregar los productos  -->
+  <direccionEnvio>
+    <calle>3a Avenida</calle>
+    <numero>7-55</numero>
+    <zona>2</zona>
+    <ciudad>Mixco</ciudad>
+    <codigoPostal>01057</codigoPostal>
+    <!--  Persona autorizada para recibir el pedido  -->
+    <receptor>Maria Renee </receptor>
+  </direccionEnvio>
+  <!--  Dirección utilizada para realizar la factura  -->
+  <direccionFacturacion>
+    <calle>8a Calle</calle>
+    <numero>10-22</numero>
+    <zona>1</zona>
+    <ciudad>Mixco</ciudad>
+    <codigoPostal>01057</codigoPostal>
+  </direccionFacturacion>
+  <!--  Lista de productos solicitados  -->
+  <productos>
+    <!--  El código del producto se maneja como atributo  -->
+    <producto codigo="REF-140G" cantidad="1">
+      <nombre>Refrigeradora</nombre>
+      <!--  Características específicas del aparato  -->
+      <caracteristicas>
+        <capacidad unidad="pies³">14</capacidad>
+        <color>gris</color>
+      </caracteristicas>
+      <precio moneda="GTQ">4850.00</precio>
+    </producto>
+    <producto codigo="MIC-1000" cantidad="1">
+      <nombre>Microondas</nombre>
+      <!--  Características específicas del aparato  -->
+      <caracteristicas>
+        <potencia unidad="W">1000</potencia>
+        <color>negro</color>
+      </caracteristicas>
+      <precio moneda="GTQ">950.00</precio>
+    </producto>
+  </productos>
+  <!--  Información adicional proporcionada por el cliente  -->
+  <observaciones>Necesito que la entrega sea durante la mañana.</observaciones>
+</pedido>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MARIA RENEE E1 - Vehiculos -->
+
+<!-- Creamos la primera Etiqueta -->
+ <vehiculos>
+        <vehiculo>bicicleta</vehiculo>
+        <!-- Creamos dentro de etiqueta su atributo -->
+        <vehiculo>coche</vehiculo>
+        <vehiculo>tractor</vehiculo>
+        <vehiculo>motocicleta</vehiculo>
+        <vehiculo>camion</vehiculo>
+        <vehiculo>tractor</vehiculo>
+        <vehiculo>lancha</vehiculo>
+        <vehiculo>avioneta</vehiculo>
+        <vehiculo>helicoptero</vehiculo>
+        <vehiculo>globo aerostatico</vehiculo>
+</vehiculos><!-- Cerramos la etiqueta principal -->

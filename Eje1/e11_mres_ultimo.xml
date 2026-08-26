@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <!-- MARIA RENEE E1 - -->
+<pedido numero="PED-004" fecha="2011-09-15" prioridad="urgente">
+  <!--  Información de la persona que realiza el pedido  -->
+  <cliente>
+    <nombre>Maria Renee</nombre>
+    <apellidos>Enriquez Sandoval</apellidos>
+  </cliente>
+  <!--  Dirección utilizada para entregar los productos  -->
+  <direccionEnvio>
+    <calle>Plaza florida</calle>
+    <numero>12</numero>
+    <ciudad>ciudad quetrzl</ciudad>
+    <codigoPostal>05020</codigoPostal>
+    <!--  Persona autorizada para recibir el pedido  -->
+    <receptor>  </receptor>
+  </direccionEnvio>
+  <!--  Dirección utilizada para realizar la factura  -->
+  <direccionFacturacion>
+    <calle>monte flor</calle>
+    <numero>56</numero>
+    <ciudad>Madrid</ciudad>
+    <codigoPostal>28055</codigoPostal>
+  </direccionFacturacion>
+  <!--  Lista de productos solicitados  -->
+  <productos>
+    <!--  El código del producto se maneja como atributo  -->
+    <producto codigo="872-AA" cantidad="1">
+      <nombre>Cortadora de césped</nombre>
+      <!--  Características específicas del producto  -->
+      <caracteristicas>
+        <tipo>eléctrico</tipo>
+      </caracteristicas>
+      <precio moneda="EUR">148.95</precio>
+    </producto>
+    <producto codigo="926-FH" cantidad="3">
+      <nombre>Podadora para setos</nombre>
+      <precio moneda="EUR">7.98</precio>
+    </producto>
+  </productos>
+  <!--  Información adicional proporcionada por el cliente  -->
+  <observaciones>Es urgente, por favor, el césped está muy alto.</observaciones>
+</pedido>

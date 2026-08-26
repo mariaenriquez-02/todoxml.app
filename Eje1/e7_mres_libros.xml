@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MARIA RENEE E1 - Triangulos -->
+
+<pedido numero="PED-002" prioridad="exprés">
+
+    <!-- Información de la persona que realiza el pedido -->
+    <cliente>
+        <nombre>Maria Renee</nombre>
+        <apellidos>Enriquez Sandoval</apellidos>
+    </cliente>
+
+    <!-- Dirección utilizada para entregar los productos -->
+    <direccionEnvio>
+        <calle>6a Avenida</calle>
+        <numero>14-30</numero>
+        <zona>1</zona>
+        <ciudad>Quetzaltenango</ciudad>
+        <codigoPostal>09001</codigoPostal>
+        <receptor>Maria Renee Enriquez Sandoval</receptor>
+    </direccionEnvio>
+
+    <!-- Dirección utilizada para realizar la factura -->
+    <direccionFacturacion>
+        <calle>6a Avenida</calle>
+        <numero>14-30</numero>
+        <zona>1</zona>
+        <ciudad>ciudad quetlal</ciudad>
+        <codigoPostal>09001</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Lista de productos solicitados -->
+    <productos>
+        <producto codigo="LIB-MAT-101" cantidad="3">
+            <nombre>libro Matemática </nombre>
+            <editorial>Educación Moderna</editorial>
+            <precio moneda="GTQ">125.00</precio>
+        </producto>
+        <producto codigo="DIC-ESP-02" cantidad="2">
+            <nombre>Diccionario de Español</nombre>
+            <editorial>Lengua Viva</editorial>
+            <precio moneda="GTQ">85.75</precio>
+        </producto>
+    </productos>
+
+    <!-- Información adicional proporcionada por el cliente -->
+    <observaciones>Necesito los libros antes del inicio de clases.</observaciones>
+
+</pedido>

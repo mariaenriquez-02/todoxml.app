@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MARIA RENEE E1 - FRUTAS -->
+
+<frutas><!-- Iniciamos con la primera etiqueta de fruta -->
+    <fruta>
+        <nombre>cereza</nombre>
+    </fruta>
+    <fruta>
+        <nombre>naranja</nombre><!-- Cada que abrimos una etiqueta es una fruta nueva -->
+    </fruta>
+    <fruta>
+        <nombre>manzana</nombre>
+    </fruta>
+    <fruta>
+        <nombre>pera</nombre>
+    </fruta>
+    <fruta>
+        <nombre>uva</nombre>
+    </fruta>
+    <fruta>
+        <nombre>banano</nombre>
+    </fruta>
+    <fruta>
+        <nombre>piña</nombre>
+    </fruta>
+    <fruta>
+        <nombre>sandia</nombre>
+    </fruta>
+    <fruta>
+        <nombre>mango</nombre>
+    </fruta>
+    <fruta>
+        <nombre>fresa</nombre>
+    </fruta>
+</frutas><!-- cerramos la etiqueta final-->

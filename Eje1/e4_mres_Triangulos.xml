@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MARIA RENEE E1 - Triangulos -->
+
+<!-- Creamos la primera Etiqueta -->
+<triangulos>
+    <triangulo base="7" altura="5" />
+    <triangulo base="2" altura="6" />
+    <triangulo base="3" altura="3" />
+    <triangulo base="4" altura="8" />
+    <triangulo base="5" altura="2" />
+    <triangulo base="6" altura="9" />
+    <triangulo base="9" altura="4" />
+    <triangulo base="10" altura="7" />
+    <triangulo base="8" altura="6" />
+    <triangulo base="1" altura="1" />
+</triangulos>
+<!-- Cerramos la etiqueta principal -->

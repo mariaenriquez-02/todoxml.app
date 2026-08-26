@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <!-- MARIA RENEE E1 - -->
+<pedido numero="PED-002" fecha="2026-06-02" prioridad="normal">
+  <!--  Información de la persona que realiza el pedido  -->
+  <cliente>
+    <nombre>María Renee</nombre>
+    <apellidos>Enriquez Sandoval</apellidos>
+  </cliente>
+  <!--  Dirección utilizada para entregar los productos  -->
+  <direccionEnvio>
+    <calle>20 Calle</calle>
+    <numero>5-60</numero>
+    <zona>10</zona>
+    <ciudad>Guatemala</ciudad>
+    <codigoPostal>01010</codigoPostal>
+    <!--  Persona autorizada para recibir el pedido  -->
+    <receptor>  </receptor>
+  </direccionEnvio>
+  <!--  Dirección utilizada para realizar la factura  -->
+  <direccionFacturacion>
+    <calle>ciudad quetla</calle>
+    <numero>35-10</numero>
+    <zona>12</zona>
+    <ciudad>Guatemala</ciudad>
+    <codigoPostal>01012</codigoPostal>
+  </direccionFacturacion>
+  <!--  Lista de productos solicitados  -->
+  <productos>
+    <!--  El código del producto se maneja como atributo  -->
+    <producto codigo="ESC-440" cantidad="1">
+      <nombre>Escritorio para computadora</nombre>
+      <!--  Características específicas del producto  -->
+      <caracteristicas>
+        <material>madera</material>
+        <color>café</color>
+      </caracteristicas>
+      <precio moneda="GTQ">1250.00</precio>
+    </producto>
+    <producto codigo="SIL-220" cantidad="4">
+      <nombre>Silla</nombre>
+      <!--  Características específicas del producto  -->
+      <caracteristicas>
+        <material>metal y tela</material>
+        <color>negro</color>
+      </caracteristicas>
+      <precio moneda="GTQ">375.00</precio>
+    </producto>
+  </productos>
+  <!--  Información adicional proporcionada por el cliente  -->
+  <observaciones>Por favor verificar que los muebles no tengan daños antes de enviarlos.</observaciones>
+</pedido>

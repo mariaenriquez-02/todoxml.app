@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pedido en una ferretería -->
+ <!-- MARIA RENEE E1 - -->
+
+<pedido numero="PED-003" fecha="2026-03-12" prioridad="normal">
+    <!-- Información de la persona que realiza el pedido -->
+    <cliente>
+        <nombre>Maria Renee</nombre>
+        <apellidos>Enriquez Sandoval</apellidos>
+    </cliente>
+
+    <!-- Dirección utilizada para entregar los productos -->
+    <direccionEnvio>
+        <calle>4a Calle</calle>
+        <numero>16-42</numero>
+        <zona>3</zona>
+        <ciudad>Ciudad quetzal</ciudad>
+        <codigoPostal>05001</codigoPostal>
+        <receptor>Daniel García</receptor>
+    </direccionEnvio>
+
+    <!-- Dirección utilizada para realizar la factura -->
+    <direccionFacturacion>
+        <calle>4a Calle</calle>
+        <numero>16-42</numero>
+        <zona>3</zona>
+        <ciudad>Escuintla</ciudad>
+        <codigoPostal>05001</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Lista de productos -->
+    <productos>
+        <producto codigo="CEM-425" cantidad="5">
+            <nombre>Cemento</nombre>
+            <peso unidad="kg">42.5</peso>
+            <precio moneda="GTQ">82.50</precio>
+        </producto>
+        <producto codigo="PVC-050" cantidad="10">
+            <nombre>Tubo PVC</nombre>
+            <diametro unidad="pulgadas">0.5</diametro>
+            <precio moneda="GTQ">18.90</precio>
+        </producto>
+        <producto codigo="TAL-E500" cantidad="1">
+            <nombre>Taladro eléctrico</nombre>
+            <caracteristicas>
+                <potencia unidad="W">500</potencia>
+                <alimentacion>eléctrica</alimentacion>
+            </caracteristicas>
+            <precio moneda="GTQ">650.00</precio>
+        </producto>
+    </productos>
+
+    <!-- Información adicional proporcionada por el cliente -->
+    <observaciones>Necesito el pedido para el próximo sábado.</observaciones>
+</pedido>
